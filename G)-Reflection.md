@@ -1,1 +1,2 @@
-j
+### To end this midcourse project, we want it to conclude with a short reflection and analysis of the implementation process and the knowledge we extract. Since the day this project was presented to us, we had in our mind the use of a sensor, so it could be interactive and something new to learn and program. Thanks to this kind of project, it helps the students to learn more in a practical way, so it will be easier to learn from our own mistakes. The timing we had to develop this project was enough and well implemented, so we could bring the final prototype on time and with the requirements that were given. 
+***
