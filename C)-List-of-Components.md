@@ -11,6 +11,8 @@
 * ### Servo Motor x1
 * ### USB Connector x1
 
+***
+
  # Nonelectrical Components:
 
 * ### Plastic Skull x1 
